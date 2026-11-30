@@ -25,14 +25,16 @@ Prima di scrivere script o proporre argomenti, leggi `reels/01-brief-cliente.md`
 2. Reel #1 "Progetta per la settimana peggiore" (bozza v1, scritta prima di conoscere il tono reale)
 3. Ricerca di mercato sul target A "ex sportivo": 18 argomenti, priorità di partenza #8, #12, #3, #1, #9
 4. Attivato il sistema Content Director (`reels/02-content-director.md`), FASE 1 completata: presentazione e richiesta materiali
+5. FASE 2-3 completate: scaricati 109 Reel montati + 10 girati grezzi dalla cartella Drive del coach, trascritti con timestamp (`reels/video-tono/trascrizioni/`, strumenti in `reels/video-tono/strumenti/`), costruito `reels/video-tono/MY-SPEAKING-DNA.md` v1.
 
-**Prossimo passo (prima attivazione Content Director, FASE 2-3):**
-1. Ricevere i campioni in `reels/video-tono/`: primo step = 5 Reel in camera + 3 audio spontanei (poi script passati, esempi riusciti, esempi da non imitare).
-2. Trascrivere con timestamp (faster-whisper) e misurare pause (ffmpeg silencedetect): PPM reali, pause, velocità narrativa vs esplicativa.
-3. Costruire `reels/video-tono/MY-SPEAKING-DNA.md` con regole operative, farlo correggere al coach (FASE 4).
-4. Prova di calibrazione (FASE 5-6): uno script con stima di durata, poi confronto con la registrazione reale.
-5. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
-6. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
+**Dati di performance noti:** visione media dei Reel 5-6 s; i migliori 20-30 s. "Il calcetto del giovedì" (scritto con il nuovo metodo, script non salvato nel repo): ~2.000 views, 20 s di visione media, ~80 like. Il coach registra a braccio partendo da bozze ChatGPT. Obiettivo: tenere il suo modo di parlare, migliorare ganci e sintesi.
+
+**Prossimo passo:**
+1. FASE 4: il coach corregge MY SPEAKING DNA (domande in fondo al documento).
+2. Recuperare video, script e numeri del Reel "calcetto del giovedì" e di altri Reel con i dati migliori/peggiori.
+3. Prova di calibrazione (FASE 5-6): uno script con stima di durata, poi confronto con la registrazione reale.
+4. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
+5. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
 
 **Divergenze da confermare col coach (nuovo prompt vs brief del 19/11):**
 - Pubblico 28-45 (nuovo) vs 25-40 (brief).
