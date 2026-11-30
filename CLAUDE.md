@@ -32,7 +32,7 @@ Prima di scrivere script o proporre argomenti, leggi `reels/01-brief-cliente.md`
 **Prossimo passo:**
 1. FASE 4 in corso: confermati analogie/ironia, niente parolacce, brand **colpadelcoach** (FrinkGym è il vecchio). Restano aperte le domande nella sezione 5 del DNA.
 2. Recuperare video, script e numeri del Reel "calcetto del giovedì" e di altri Reel con i dati migliori/peggiori.
-3. Prova di calibrazione (FASE 5-6): uno script con stima di durata, poi confronto con la registrazione reale.
+3. Prova di calibrazione (FASE 5-6): scritto `reels/script/reel-02-alcol-fila-alle-poste.md` (105 parole, stima ~43 s girato / ~38 s montato). In attesa della registrazione del coach per il confronto. Il coach ha scartato gli argomenti #12, #1 e #2 della ricerca. Altri argomenti proposti e non ancora usati: brucia grassi = caffè da 40 €, sonno 5 ore e muscolo, risparmio energetico/NEAT, mito dei 2 litri d'acqua, creatina.
 4. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
 5. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
 
