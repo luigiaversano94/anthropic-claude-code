@@ -11,7 +11,7 @@ All'inizio di ogni sessione, agisci secondo il master prompt e riparti dallo sta
 - `reels/00-master-prompt.md`: ruolo, regole e formato di consegna (vincolante)
 - `reels/01-brief-cliente.md`: offerta, posizionamento, persona, funnel, ipotesi operative
 - `reels/02-content-director.md`: ruolo di Content Director personale (analisi della voce, controllo dei tempi, formato per Reel animati). Prevale sul master prompt dove diverge
-- `reels/video-tono/MY-SPEAKING-DNA.md`: profilo comunicativo del coach (da creare dopo l'analisi dei campioni)
+- `reels/video-tono/MY-SPEAKING-DNA.md`: profilo comunicativo del coach (v1.1): riferimento principale per ogni script
 - `reels/ricerche/`: ricerche di mercato con fonti
 - `reels/script/`: script consegnati
 - `reels/video-tono/`: video del coach da analizzare per tono e stile, e relativa analisi
@@ -30,7 +30,7 @@ Prima di scrivere script o proporre argomenti, leggi `reels/01-brief-cliente.md`
 **Dati di performance noti:** visione media dei Reel 5-6 s; i migliori 20-30 s. "Il calcetto del giovedì" (scritto con il nuovo metodo, script non salvato nel repo): ~2.000 views, 20 s di visione media, ~80 like. Il coach registra a braccio partendo da bozze ChatGPT. Obiettivo: tenere il suo modo di parlare, migliorare ganci e sintesi.
 
 **Prossimo passo:**
-1. FASE 4: il coach corregge MY SPEAKING DNA (domande in fondo al documento).
+1. FASE 4 in corso: confermati analogie/ironia, niente parolacce, brand **colpadelcoach** (FrinkGym è il vecchio). Restano aperte le domande nella sezione 5 del DNA.
 2. Recuperare video, script e numeri del Reel "calcetto del giovedì" e di altri Reel con i dati migliori/peggiori.
 3. Prova di calibrazione (FASE 5-6): uno script con stima di durata, poi confronto con la registrazione reale.
 4. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).

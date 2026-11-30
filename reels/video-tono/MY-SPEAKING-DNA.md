@@ -1,6 +1,6 @@
 # MY SPEAKING DNA — v1
 
-Data: 30/11/2026 · Stato: **bozza da far correggere al coach (FASE 4)**
+Data: 30/11/2026 · Stato: **v1.1, prime correzioni del coach recepite (30/11/2026)**
 
 Base: 98 Reel parlati montati (gennaio-luglio 2026, ~19.700 parole, ~116 minuti) + 10 girati grezzi senza montaggio. Trascrizioni in `trascrizioni/`.
 Legenda: ✅ misurato sui dati · 👂 osservato in più Reel · ❓ ipotesi da confermare.
@@ -67,12 +67,12 @@ Parli a **un** "tu" preciso, dentro una situazione riconoscibile. Funziona. Il p
 - "È inutile che ti nascondi, ti vedo."
 - "Calmati, che il problema non sei tu."
 - "La mattina può darti energia, ma io non mi alzerei mai."
-- "Oh, non hai capito un cazzo se pensi che…"
+- ~~"Oh, non hai capito un cazzo se pensi che…"~~ → era un esperimento: **niente parolacce** ✅ (confermato dal coach)
 - "…ma leggiti la descrizione, va, che è meglio."
 - "Il cardio a digiuno brucia più grassi. Quante volte hai sentito questa stupidaggine?"
 - "Sciocchezze che lasciamo ai ciarlatani."
 
-Tono: fratello maggiore che ti sfotte perché ti vuole bene. **Regola:** una battuta secca per Reel, mai due di fila. La provocazione va bene se è seguita subito da un dato o un meccanismo.
+Tono: fratello maggiore che ti sfotte perché ti vuole bene. ✅ Analogie e ironia secca confermate dal coach come registro naturale. **Regola:** una battuta secca per Reel, mai due di fila. La provocazione va bene se è seguita subito da un dato o un meccanismo.
 
 ### 2.4 La scienza spiegata con meccanismi concreti 👂
 - Freni e acceleratori sulle cellule di grasso
@@ -167,12 +167,16 @@ Sono circa 75 parole: 26 s di montato, invece degli 88 s dell'originale. Il less
 
 ---
 
-## 5. Da confermare con il coach (FASE 4)
-1. Le analogie "Se…" e l'ironia secca sono il tuo registro preferito, o in quei Reel brevi stavi "recitando"?
-2. La parolaccia ("non hai capito un cazzo") la vuoi tenere come segno distintivo o era un esperimento?
-3. "Fing Gym" / "Frank Gibby" nelle trascrizioni: è il nome del brand o del profilo? Come si scrive?
-4. Hai un accento o espressioni regionali che vuoi tenere? Dal testo non riesco a valutarlo bene ("va", "un attimo").
-5. Quali Reel hanno avuto i numeri migliori, oltre al calcetto? Senza questi dati le regole sul gancio si basano sulla tenuta generale e non sul tuo pubblico.
+## 5. Identità e risposte del coach
+- **Brand attuale:** **colpadelcoach**. "FrinkGym" è il vecchio brand, da non usare più (nelle trascrizioni compare storpiato come "Fing Gym"/"Frank Gibby").
+- **Analogie "Se…" e ironia secca:** confermate come registro naturale ✅
+- **Parolacce:** no, "non hai capito un cazzo" era un esperimento ✅
+
+### Ancora aperte
+1. Accento o espressioni regionali da tenere ("va", "un attimo")?
+2. Quali Reel hanno avuto i numeri migliori e peggiori, oltre al calcetto?
+3. Script, video e numeri del Reel "Il calcetto del giovedì".
 
 ## Registro aggiornamenti
 - v1 (30/11/2026): prima versione da 98 Reel montati + 10 girati grezzi.
+- v1.1 (30/11/2026): brand colpadelcoach, niente parolacce, analogie e ironia confermate.
