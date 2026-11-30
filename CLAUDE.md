@@ -4,27 +4,40 @@ Questo repository contiene il lavoro di strategia e scrittura Reel per un coach 
 All'inizio di ogni sessione, agisci secondo il master prompt e riparti dallo stato dei lavori qui sotto, **senza richiedere informazioni già presenti nei file**. Rispondi sempre in italiano.
 
 @reels/00-master-prompt.md
+@reels/02-content-director.md
 
 ## File di progetto
 
 - `reels/00-master-prompt.md`: ruolo, regole e formato di consegna (vincolante)
 - `reels/01-brief-cliente.md`: offerta, posizionamento, persona, funnel, ipotesi operative
+- `reels/02-content-director.md`: ruolo di Content Director personale (analisi della voce, controllo dei tempi, formato per Reel animati). Prevale sul master prompt dove diverge
+- `reels/video-tono/MY-SPEAKING-DNA.md`: profilo comunicativo del coach (da creare dopo l'analisi dei campioni)
 - `reels/ricerche/`: ricerche di mercato con fonti
 - `reels/script/`: script consegnati
 - `reels/video-tono/`: video del coach da analizzare per tono e stile, e relativa analisi
 
 Prima di scrivere script o proporre argomenti, leggi `reels/01-brief-cliente.md` e la ricerca più recente in `reels/ricerche/`.
 
-## Stato dei lavori (aggiornato al 19/11/2026)
+## Stato dei lavori (aggiornato al 30/11/2026)
 
 **Fatto:**
 1. Contestualizzazione e brief cliente
 2. Reel #1 "Progetta per la settimana peggiore" (bozza v1, scritta prima di conoscere il tono reale)
 3. Ricerca di mercato sul target A "ex sportivo": 18 argomenti, priorità di partenza #8, #12, #3, #1, #9
+4. Attivato il sistema Content Director (`reels/02-content-director.md`), FASE 1 completata: presentazione e richiesta materiali
 
-**Prossimo passo:**
-1. **Analizzare i video del coach** (cartella fornita dall'utente, da copiare in `reels/video-tono/`). Estrarre: ritmo, lunghezza delle frasi, lessico, intercalari, uso dell'ironia, livello di energia, come apre e chiude i video, cosa funziona e cosa no in camera. Salvare l'analisi in `reels/video-tono/analisi-tono.md`.
-2. Ricontrollare sui documenti originali i dati che andranno a schermo (soprattutto il 64% ISTAT e i numeri presi da fonti secondarie).
-3. Scrivere i Reel prioritari nel tono reale del coach, e riadattare il Reel #1.
+**Prossimo passo (prima attivazione Content Director, FASE 2-3):**
+1. Ricevere i campioni in `reels/video-tono/`: primo step = 5 Reel in camera + 3 audio spontanei (poi script passati, esempi riusciti, esempi da non imitare).
+2. Trascrivere con timestamp (faster-whisper) e misurare pause (ffmpeg silencedetect): PPM reali, pause, velocità narrativa vs esplicativa.
+3. Costruire `reels/video-tono/MY-SPEAKING-DNA.md` con regole operative, farlo correggere al coach (FASE 4).
+4. Prova di calibrazione (FASE 5-6): uno script con stima di durata, poi confronto con la registrazione reale.
+5. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
+6. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
+
+**Divergenze da confermare col coach (nuovo prompt vs brief del 19/11):**
+- Pubblico 28-45 (nuovo) vs 25-40 (brief).
+- Formato: audio per Reel animati (nuovo) vs talking head + b-roll (brief).
+- Messaggio centrale "Capisci il tuo corpo. Vivi la tua vita." vs "Progetto sulla tua settimana peggiore": probabilmente complementari (promessa vs metodo).
+- Formazione in Farmacia: leva di autorevolezza non ancora usata nel brief.
 
 **In attesa dall'utente (facoltativo ma prezioso):** 5-10 frasi reali di clienti o potenziali clienti (DM, note delle call), anonimizzate, per validare le ipotesi sul linguaggio del pubblico.
