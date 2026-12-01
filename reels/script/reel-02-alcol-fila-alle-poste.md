@@ -135,3 +135,35 @@ Mandami l'audio grezzo (anche il vocale va bene) e, se lo monti, la versione fin
 1. durata stimata contro durata reale;
 2. frasi che hai cambiato spontaneamente;
 3. dove hai messo le pause.
+
+---
+
+## Esito della registrazione (take 1, 01/12/2026)
+
+Audio: `reels/registrazioni/reel-02-take1.mp3` (vocale WhatsApp, letto dallo script). Trascrizione con tempi: `reel-02-take1.json`.
+
+### Durata: previsione contro realtà
+| | Previsto | Reale | Errore |
+|---|---|---|---|
+| Durata registrazione | ~43 s | **36,5 s** (parlato 35,6 s) | −15% |
+| Parole | 105 | 114 (+9 aggiunte da te) | |
+| Velocità | 155 parole/min | **192 parole/min** | +24% |
+| Pause ≥ 0,25 s | ~7, una da 0,8 s | 6, la più lunga 0,52 s | Le pause enfatiche non ci sono |
+
+**Lettura:** quando leggi uno script corto vai molto più veloce di quando improvvisi (155 parole/min nei girati grezzi). Le frasi brevi non ti rallentano: ti fanno correre. Le ultime tre frasi (chiusura e CTA) sono uscite attaccate, 8 secondi senza respiro.
+
+### Cosa hai cambiato spontaneamente
+| Script | Detto | Lettura |
+|---|---|---|
+| "E i grassi della pizza? Restano in fila." | "E i grassi della pizza restano in fila." | Hai tolto la domanda. Da verificare se è un'abitudine (nei Reel le domande retoriche le usi) |
+| "E chi aspetta, finisce in magazzino." | "E chi aspetta, **prima o poi deve** finire in magazzino." | Più morbido e anche **più corretto** scientificamente. Da tenere |
+| "Non ti dico di non bere." | "Non ti dico di non bere **e nemmeno di farlo**." | Istinto da farmacista: non vuoi sembrare che inviti a bere. Segnale di posizionamento, da tenere nei temi delicati |
+| "Ti dico di sapere cosa succede." | "Ti dico **semplicemente** di sapere…" | "Semplicemente" è una tua parola (21 volte nei Reel). Va bene, una volta |
+
+Tutto il resto, gancio compreso, l'hai detto **parola per parola**: il registro è giusto.
+
+### Calibrazione (provvisoria, 1 registrazione)
+- **Script letti:** stima a **~190 parole/min** (parole ÷ 3,2 = secondi). Per questo Reel, 105 parole ≈ 33 s.
+- **Improvvisato:** resta ~155 parole/min.
+- **Pause:** non contare sulle pause enfatiche nella lettura. Nel Reel animato si possono aggiungere al montaggio (0,5-0,8 s sui punti battuta), e il montaggio dell'animazione allunga invece di comprimere.
+- Servono almeno altre 2 registrazioni prima di cambiare le regole del DNA in modo stabile.

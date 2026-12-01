@@ -33,6 +33,7 @@ Cosa dicono:
 ### Regola di stima dei tempi (da validare con la prova di calibrazione)
 - **Registrazione:** parole ÷ 2,6 = secondi di girato (≈155 parole al minuto)
 - **Reel pubblicato:** parole ÷ 2,9 = secondi dopo il montaggio (≈175 parole al minuto)
+- **Script letto (calibrazione 01/12, 1 take ❓):** parole ÷ 3,2 = secondi (**≈190 parole al minuto**). Quando leggi frasi brevi vai più veloce di quando improvvisi, e salti le pause enfatiche. Vedi `reels/script/reel-02-alcol-fila-alle-poste.md`.
 
 | Durata pubblicata | Parole massime |
 |---|---|
@@ -86,7 +87,7 @@ Il tuo modo di entrare nella spiegazione: **"Ma c'è una spiegazione."**, "Quest
 ### 2.5 Lessico autentico da conservare 👂
 - Pancetta, divano, aperitivo, pizza del sabato, sgarro, "ti ammazzi di allenamento", "torni a casa distrutto"
 - Fandonie, stupidaggine, "nei secoli dei secoli", "un attimo"
-- Connettivi tuoi: **quindi**, **e soprattutto**, **il problema è che**, **sappi che**, **ricordati che**
+- Connettivi tuoi: **quindi**, **semplicemente**, **e soprattutto**, **il problema è che**, **sappi che**, **ricordati che**
 - "Con i miei clienti…" come prova sul campo
 
 ### 2.6 Formati che ti vengono naturali 👂
@@ -180,3 +181,4 @@ Sono circa 75 parole: 26 s di montato, invece degli 88 s dell'originale. Il less
 ## Registro aggiornamenti
 - v1 (30/11/2026): prima versione da 98 Reel montati + 10 girati grezzi.
 - v1.1 (30/11/2026): brand colpadelcoach, niente parolacce, analogie e ironia confermate.
+- v1.2 (01/12/2026): prima calibrazione (Reel #2, letto): ~190 parole/min in lettura. Modifiche spontanee: ammorbidisce le affermazioni nette ("prima o poi deve"), aggiunge un bilanciamento sui temi delicati ("e nemmeno di farlo"). Da confermare con altre registrazioni.
