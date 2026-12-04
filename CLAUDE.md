@@ -12,7 +12,7 @@ All'inizio di ogni sessione, agisci secondo il master prompt e riparti dallo sta
 - `reels/01-brief-cliente.md`: offerta, posizionamento, persona, funnel, ipotesi operative
 - `reels/02-content-director.md`: ruolo di Content Director personale (analisi della voce, controllo dei tempi, formato per Reel animati). Prevale sul master prompt dove diverge
 - `reels/video-tono/MY-SPEAKING-DNA.md`: profilo comunicativo del coach (v1.1): riferimento principale per ogni script
-- `reels/ricerche/`: ricerche di mercato con fonti
+- `reels/ricerche/`: ricerche di mercato e selezioni di argomenti, con fonti
 - `reels/script/`: script consegnati
 - `reels/video-tono/`: video del coach da analizzare per tono e stile, e relativa analisi
 
@@ -33,8 +33,9 @@ Prima di scrivere script o proporre argomenti, leggi `reels/01-brief-cliente.md`
 1. FASE 4 in corso: confermati analogie/ironia, niente parolacce, brand **colpadelcoach** (FrinkGym è il vecchio). Restano aperte le domande nella sezione 5 del DNA.
 2. Recuperare video, script e numeri del Reel "calcetto del giovedì" e di altri Reel con i dati migliori/peggiori.
 3. Prova di calibrazione (FASE 5-6): scritto `reels/script/reel-02-alcol-fila-alle-poste.md` (105 parole, stima ~43 s girato / ~38 s montato). Registrato il 01/12 (take 1, `reels/registrazioni/`): 36,5 s contro 43 previsti, ~190 parole/min in lettura; esito nello script e nel DNA v1.2. Servono altre 2 registrazioni per stabilizzare la calibrazione. Il coach ha scartato gli argomenti #12, #1 e #2 della ricerca. Altri argomenti proposti e non ancora usati: brucia grassi = caffè da 40 €, sonno 5 ore e muscolo, risparmio energetico/NEAT, mito dei 2 litri d'acqua, creatina.
-4. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
-5. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
+4. Nuova selezione di argomenti (Reel + caroselli, dicembre): `reels/ricerche/2026-12-argomenti-reel-caroselli.md`, con piano settimanale. In attesa della scelta del coach.
+5. Ricontrollare sui documenti originali i dati a schermo (soprattutto il 64% ISTAT e i numeri da fonti secondarie).
+6. Riallineare il brief alle divergenze emerse col nuovo prompt (vedi sotto), poi riscrivere Reel #1 e i prioritari.
 
 **Divergenze da confermare col coach (nuovo prompt vs brief del 19/11):**
 - Pubblico 28-45 (nuovo) vs 25-40 (brief).
