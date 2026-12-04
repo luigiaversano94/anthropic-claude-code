@@ -52,7 +52,8 @@ Prima le analisi, poi il barattolo.
 *Fonte: LeBoff et al., N Engl J Med 2022 · PMID 35939577*
 
 ## Slide 7 — Omega-3 · 5
-Nello stesso grande studio, 1 g al giorno in persone sane non ha ridotto infarti, ictus e tumori.
+In persone sane, 1 g al giorno non ha ridotto gli eventi cardiovascolari gravi nel loro insieme, né i tumori.
+Sugli infarti c'è un segnale positivo, ma è un risultato secondario.
 Mangi pesce due volte a settimana? Probabilmente sei già a posto.
 Se te li ha prescritti il medico, è un altro discorso.
 *Fonte: Manson et al., N Engl J Med 2019 · PMID 30415637*
@@ -66,19 +67,39 @@ prima mangiare, dormire, allenarti con un piano.
 
 ---
 
-## Caption
-> Ogni settimana mi chiedono "ma questo funziona?".
-> Allora ho fatto la pagella, da farmacista e da coach.
+## Caption (v2, con note tecniche)
+
+> Ogni settimana mi chiedono "ma questo funziona?". Allora ho fatto la pagella, da farmacista e da coach. Oggi i promossi, con le note tecniche che nelle slide non ci stavano.
 >
-> Oggi i promossi. Il 9 della creatina sorprende ancora qualcuno. La vitamina D prende due voti, e ti spiego perché.
+> 💪 CREATINA – 9
+> Funziona negli sforzi brevi e intensi: sala pesi, sprint, calcetto, crossfit. Se non ti alleni, per la prestazione non ti serve. Prendi il monoidrato, il più studiato: le forme "avanzate" non hanno dimostrato di funzionare meglio. 3-5 g al giorno, anche nei giorni di riposo, senza cicli. Il chilo in più dei primi giorni è acqua dentro il muscolo, non grasso. Fai le analisi? Dillo al medico: può alzare la creatinina nel sangue senza che i reni abbiano nulla.
 >
-> I voti non dicono se un integratore "fa bene" o "fa male". Dicono quanto è provato che faccia quello che promette, in una persona sana che si allena.
+> ☕ CAFFEINA – 8
+> 3-6 mg per kg, circa 60 minuti prima. Per 80 kg sono 240-480 mg: il primo valore sono circa 3 espressi. Oltre non serve, aumentano solo gli effetti collaterali. Resta in circolo per ore: se ti alleni la sera, il prezzo lo paghi con il sonno.
 >
-> Le fonti sono in fondo a ogni slide: le trovi su PubMed con il numero PMID.
+> 🥛 PROTEINE IN POLVERE – 7
+> Conta la quota totale della giornata, non lo shaker dopo la palestra. Oltre circa 1,6 g per kg al giorno, in media non aggiungono altro muscolo. Negli studi funzionano di più in chi si allena da tempo, un po' meno con l'avanzare dell'età.
 >
-> Nella parte 2 arrivano i bocciati. Secondo te chi c'è? Scrivilo nei commenti.
+> ☀️ VITAMINA D – 9 se sei carente, 3 se non lo sei
+> Prima il dosaggio nel sangue (25-OH vitamina D), poi il barattolo. È liposolubile: si accumula, quindi niente dosi "a occhio".
+>
+> 🐟 OMEGA-3 – 5
+> Nelle persone sane, 1 g al giorno non ha ridotto gli eventi cardiovascolari gravi nel loro insieme (sugli infarti c'è un segnale, ma secondario). Se mangi pesce grasso due volte a settimana, probabilmente sei già a posto. Se te li ha prescritti il medico è un'altra storia: lì le dosi e gli obiettivi sono diversi.
+>
+> Fonti in fondo a ogni slide, con il PMID per trovarle su PubMed.
+>
+> Nella parte 2 arrivano i bocciati. Secondo te chi c'è? Scrivilo qui sotto 👇
 >
 > ⚠️ Contenuto informativo. Se hai patologie o prendi farmaci, parlane con il tuo medico.
+
+*Lunghezza: ~1915 caratteri su 2.200 consentiti da Instagram.*
+
+### Fonti delle note tecniche in caption
+- Creatina (efficace negli sforzi intensi e intermittenti; monoidrato come forma di riferimento; 3-5 g/die di mantenimento; aumento di peso iniziale da ritenzione idrica; possibile aumento della creatinina sierica senza danno renale nei sani): Kreider 2017, PMID 28615996.
+- Caffeina (3-6 mg/kg, di solito ~60 min prima; dosi molto alte non necessarie e con più effetti collaterali): Guest 2021, PMID 33388079.
+- Proteine (soglia ~1,6 g/kg/die; effetto maggiore negli allenati e minore con l'età): Morton 2018, PMID 28698222.
+- Vitamina D (dosaggio della 25-OH vitamina D; liposolubile, quindi accumulabile): farmacologia di base, nessuna dose indicata.
+- Omega-3: Manson 2019, PMID 30415637 (abstract verificato il 04/12/2026).
 
 **CTA scelta:** salvataggio, più il follow per la parte 2. La domanda nei commenti ("chi c'è tra i bocciati?") funziona come gancio per la parte 2: rispondere ai commenti, e nella parte 2 citare chi aveva indovinato.
 
@@ -91,6 +112,6 @@ prima mangiare, dormire, allenarti con un piano.
 | Caffeina | Posizione ISSN: benefici a 3-6 mg/kg, dose minima forse 2 mg/kg, 9 mg/kg ricca di effetti collaterali | "Circa 3 espressi": un espresso contiene ~60-100 mg, molto variabile |
 | Proteine | Meta-analisi di 49 RCT, 1.863 persone: oltre ~1,62 g/kg/die nessun guadagno ulteriore di massa magra | È un valore medio, con un intervallo di confidenza ampio |
 | Vitamina D | VITAL: 25.871 adulti, 2.000 UI/die, nessuna riduzione delle fratture | **Non** selezionati per carenza: non vale per i carenti, da qui il doppio voto |
-| Omega-3 | VITAL: 1 g/die, nessuna riduzione di eventi cardiovascolari maggiori e tumori invasivi | Prevenzione primaria in persone sane. Non riguarda trattamenti prescritti (es. trigliceridi alti) |
+| Omega-3 | VITAL: 1 g/die, nessuna riduzione dell'endpoint primario (eventi cardiovascolari maggiori: HR 0,92, IC 0,80-1,06) né dei tumori invasivi. Endpoint secondario: infarti totali HR 0,72 (IC 0,59-0,90) | Prevenzione primaria in persone sane. Il dato sugli infarti è secondario: non va presentato come risultato principale, ma nemmeno nascosto. Non riguarda trattamenti prescritti (es. trigliceridi alti) |
 
 **Da non aggiungere senza fonte:** dosi per patologie, nomi di prodotti o marchi.
